@@ -26,7 +26,7 @@
 </ul>
 
 ```
-<img src="https://prod-files-secure.s3.us-west-2.amazonaws.com/a91b65f4-9602-44ec-876e-98bc83e4c4c5/843338b0-a4c1-416c-bc60-7ee8601d8981/Untitled.png"/>
+![image](https://github.com/imfine100/kimbug-html/assets/133769223/b1553fe0-2d7b-4ebb-a315-0707dbddafa2)
 
 ```html
 <h1>급상승 검색어</h1>
@@ -45,6 +45,6 @@
 </ol>
 ```
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/a91b65f4-9602-44ec-876e-98bc83e4c4c5/439176d1-9712-4198-a550-725f5a83f18c/Untitled.png)
+![image](https://github.com/imfine100/kimbug-html/assets/133769223/0ab3ab08-fc9b-4263-9bb3-5b80e7b36805)
 
 ⇒ 숫자 안 적어줘도 자동으로 붙음
