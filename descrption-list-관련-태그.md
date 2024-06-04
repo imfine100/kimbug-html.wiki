@@ -1,4 +1,4 @@
-### dl (description list) 태그
+### 1. dl (description list) 태그
 
 1. 언제 사용하나요?
    * 용어를 정의할 때
@@ -14,7 +14,7 @@
 ***
 
 
-### 예시
+### 2.예시
 
  1) `dd` 내부에 `a 태그`를 넣어서도 사용이 가능함
 
@@ -94,4 +94,4 @@
 </dl>
 
 ```
-![](![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/a91b65f4-9602-44ec-876e-98bc83e4c4c5/e7439b24-9c81-46a7-98df-ba5783b54d53/Untitled.png))
+![image](https://github.com/imfine100/kimbug-html/assets/133769223/a2b0309e-a016-4157-a898-9f9e9ab9c01a)
