@@ -24,7 +24,8 @@
 <audio src="/assets/audios/kimbug.mp3" loop autoplay></audio>
 ```
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/a91b65f4-9602-44ec-876e-98bc83e4c4c5/ab467ccc-7550-4395-ada9-944011139c57/Untitled.png)
+![image](https://github.com/imfine100/kimbug-html/assets/133769223/b8aca2d5-b196-4fc8-9557-5d69decd9024)
+
 
 ```html
 <!--https://developer.mozilla.org/en-US/docs/Web/HTML/Element/audio 참고!-->
@@ -70,7 +71,8 @@
 </video>
 ```
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/a91b65f4-9602-44ec-876e-98bc83e4c4c5/ee359cbe-47e7-4bf0-bd8e-b8f8e2d782dc/Untitled.png)
+![image](https://github.com/imfine100/kimbug-html/assets/133769223/2e00e259-7b1c-4209-b605-d52ca14131c1)
+
 
 ```html
 <!--autoplay 사용하면 자동 재생 가능-->
@@ -95,4 +97,4 @@
 
 html이나 컨텐츠를 넣을 때 사용함. 유튜브, 트위터 등을 쉐어할 때 복붙해서 사용하면 됨.
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/a91b65f4-9602-44ec-876e-98bc83e4c4c5/aa2fb10c-48ed-4e94-bfab-d206230db143/Untitled.png)
+![image](https://github.com/imfine100/kimbug-html/assets/133769223/8ff6f1db-c002-4806-ba6b-00d920cb009b)
